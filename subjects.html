@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every senior school subject, searchable | CBC Compass</title>
+<meta name="description" content="Search or filter every learning area offered in Kenyan senior school, with its pathway, track and whether it is core or elective.">
+<meta name="theme-color" content="#07453a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M32 13l7.8 25.5L32 33.5 24.2 38.5 32 13z" fill="#fbf7f0"/><path d="M32 51l-7.8-25.5L32 30.5l7.8-5L32 51z" fill="#b3222c"/></svg>
+      </span>
+      <span class="brand-text"><strong>CBC Compass</strong><span>Kenya · Grade 7–12</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span> <span>Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="journey.html">The journey</a>
+      <a href="pathways.html">Pathways</a>
+      <a href="subjects.html">Subjects</a>
+      <a href="assessment.html">Assessment</a>
+      <a href="careers.html">Careers</a>
+      <a href="faq.html">FAQ</a>
+      <a href="resources.html">Resources</a>
+      <a class="nav-cta" href="choose.html#finder">Find your path</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Subjects</p>
+      <h1>Every learning area, in one place.</h1>
+      <p class="lede">All the subjects offered in Grades 10 to 12, with the pathway and track each belongs to. Search a subject you are considering, or filter by pathway.</p>
+    </div>
+  </div>
+
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="filters">
+        <div class="search-box">
+          <label class="sr-only" for="subject-search">Search learning areas</label>
+          <input id="subject-search" type="search" placeholder="Search: chemistry, film, sign language…" autocomplete="off">
+        </div>
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="core" aria-pressed="false">Compulsory</button>
+        <button class="filter-btn" type="button" data-filter="stem" aria-pressed="false">STEM</button>
+        <button class="filter-btn" type="button" data-filter="social" aria-pressed="false">Social Sciences</button>
+        <button class="filter-btn" type="button" data-filter="arts" aria-pressed="false">Arts &amp; Sports</button>
+      </div>
+
+      <p class="result-count" id="subject-count" aria-live="polite">Loading…</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Senior school learning areas by pathway and track</caption>
+          <thead>
+            <tr>
+              <th scope="col">Learning area</th>
+              <th scope="col">Pathway</th>
+              <th scope="col">Track</th>
+              <th scope="col">Type</th>
+            </tr>
+          </thead>
+          <tbody id="subjects-body"></tbody>
+        </table>
+        <div class="empty" id="subject-empty" hidden>
+          <p>No learning area matches that search.</p>
+          <p class="note">Try a shorter word, or clear the filter.</p>
+        </div>
+      </div>
+
+      <p class="table-note">
+        Your three electives come from the pathway you are placed in — at least two of them, and all three if you want.
+        Physical Education, ICT skills and Community Service Learning are timetabled for every learner but are not counted
+        among the electives. Mathematics appears once here, as a core subject, although the pathways page counts it within STEM's
+        Pure Sciences list. A school only offers subjects it has teachers and facilities for, so confirm the list locally.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="grid grid--3">
+        <div class="card">
+          <span class="pill pill--core">Core</span>
+          <h3 style="margin-top:12px">Four for everyone</h3>
+          <p>English; Kiswahili or KSL; Mathematics; Community Service Learning. No pathway, no choice — these follow you to Grade 12.</p>
+        </div>
+        <div class="card">
+          <span class="pill">Elective</span>
+          <h3 style="margin-top:12px">Three you choose</h3>
+          <p>Chosen from your pathway, usually in the combination your school publishes. These are where your specialisation actually lives.</p>
+        </div>
+        <div class="card">
+          <span class="pill pill--stem">Complementary</span>
+          <h3 style="margin-top:12px">One you can borrow</h3>
+          <p>Some pathways list complementary subjects you may take from outside. It is the legitimate way to keep a second interest alive.</p>
+        </div>
+      </div>
+      <div class="next-step" style="margin-top:30px">
+        <div>
+          <h2>Now put three of them together</h2>
+          <p>How combinations work, and what placement looks at.</p>
+        </div>
+        <a class="btn btn--primary" href="choose.html">Build a combination</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 13l7.8 25.5L32 33.5 24.2 38.5 32 13z" fill="#fbf7f0"/><path d="M32 51l-7.8-25.5L32 30.5l7.8-5L32 51z" fill="#b3222c"/></svg>
+        </span>
+        <span class="brand-text"><strong>CBC Compass</strong><span>Kenya · Grade 7–12</span></span>
+      </a>
+      <p>An independent guide to Kenya's competency-based curriculum. Not affiliated with KICD, KNEC or the Ministry of Education — always confirm details with your school.</p>
+    </div>
+    <div>
+      <h3>Learn</h3>
+      <ul>
+        <li><a href="journey.html">The journey</a></li>
+        <li><a href="pathways.html">Pathways</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Decide</h3>
+      <ul>
+        <li><a href="choose.html">Find your path</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="assessment.html">Assessment</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul>
+        <li><a href="faq.html">Questions</a></li>
+        <li><a href="resources.html">Study resources</a></li>
+        <li><a href="resources.html#official">Official links</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> CBC Compass</p>
+    <p>Content checked November 2026 · Curriculum rules do change</p>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/subjects.js"></script>
+</body>
+</html>
