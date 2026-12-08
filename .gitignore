@@ -1,0 +1,19 @@
+# local build output for Freebuff Sites (served copy of the site)
+public/
+
+# unrelated sub-project and pages kept out of the published repo
+site/
+eighteen.html
+music.html
+
+# local dev/server helpers and logs
+serve.ps1
+server.log
+.agent-probe.log
+build-sites.ps1
+build-status.txt
+.freebuff/
+
+# OS cruft
+.DS_Store
+Thumbs.db
